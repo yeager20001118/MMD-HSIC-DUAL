@@ -132,14 +132,14 @@ Faculty of Science, Computer Science, University of British Columnbia
 Amii Canada
 
 ## Bibtex
-
+```
 @inproceedings{zhou2025dual,
   title={DUAL: Learning Diverse Kernels for Aggregated Two-sample and Independence Testing},
   author={Zhou, Zhijian and Tian, Xunye and Peng, Liuhua and Lei, Chao and Schrab, Antonin and Sutherland, Danica J and Liu, Feng},
   booktitle={NeurIPS},
   year={2025}
 }
-
+```
 ## License
 
 MIT License (see [LICENSE](./LICENSE))
